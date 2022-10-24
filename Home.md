@@ -10,5 +10,5 @@
 * [Blockquotes](https://github.com/nish0156/Studieteknik/wiki/Blockquotes)
 * [Lists](https://github.com/nish0156/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/nish0156/Studieteknik/wiki/Paragraphs)
-* [Congratulations](https://github.com/nish0156/Studieteknik/wiki/Congratulations)
+
 
