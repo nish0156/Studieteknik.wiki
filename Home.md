@@ -6,5 +6,6 @@
 * [Italics and bold](https://github.com/nish0156/Studieteknik/wiki/Italics-and-bold)
 * [Headers](https://github.com/nish0156/Studieteknik/wiki/Headers)
 * [Links](https://github.com/nish0156/Studieteknik/wiki/Links)
+* [Images](https://github.com/nish0156/Studieteknik/wiki/_new)
 
 
