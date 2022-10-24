@@ -8,5 +8,5 @@
 * [Links](https://github.com/nish0156/Studieteknik/wiki/Links)
 * [Images](https://github.com/nish0156/Studieteknik/wiki/Images)
 * [Blockquotes](https://github.com/nish0156/Studieteknik/wiki/Blockquotes)
-
+* [Lists](https://github.com/nish0156/Studieteknik/wiki/Lists)
 
