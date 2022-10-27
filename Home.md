@@ -16,4 +16,10 @@
 2. En stor gaming firma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære.-Agile
 3. Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende .Firmaet afgøre selv design, hvor brugerne bare selv må lære at bruge app'en gennem en serie af vejledninger(f.eks. itslearning applikation)-Agile
 
-
+### User story for søgemaskinen for H3 forløb:
+* Bruger præsenteres for menu med 3 muligheder:
+  * Søg på fag
+  * Søg på lærer
+  * Søg på elev
+* Bruger vælger 1, 2 eller 3
+* Programmet retunerer søgeresultatet
