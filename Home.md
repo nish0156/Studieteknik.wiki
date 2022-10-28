@@ -25,4 +25,7 @@
 * Bruger indtaster søgetekst
 * Programmet retuneres efter søgtekst
 ### [Use Case](https://github.com/nish0156/Studieteknik/wiki/Use-Case)
-### 
+### Design
+* Wireframe
+![wireframe](https://user-images.githubusercontent.com/79837365/198514031-79386fef-286e-4a2c-be99-063fa4568f10.png)
+
