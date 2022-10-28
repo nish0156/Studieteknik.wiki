@@ -28,4 +28,8 @@
 ### Design
 * Wireframe
 ![wireframe](https://user-images.githubusercontent.com/79837365/198514031-79386fef-286e-4a2c-be99-063fa4568f10.png)
+* Mockup
+![mockup](https://user-images.githubusercontent.com/79837365/198529009-de5cbe9f-740e-40d1-aab7-f5368d17c00b.png)
+
+
 
