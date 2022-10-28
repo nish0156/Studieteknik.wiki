@@ -25,3 +25,4 @@
 * Bruger indtaster søgetekst
 * Programmet retuneres efter søgtekst
 ### [Use Case](https://github.com/nish0156/Studieteknik/wiki/Use-Case)
+### 
